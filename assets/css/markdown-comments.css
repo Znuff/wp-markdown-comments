@@ -1,0 +1,29 @@
+/* Rendered comment content - structural styling only */
+.comment-content code {
+    padding: 2px 6px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+}
+
+.comment-content pre {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+}
+
+.comment-content pre code {
+    padding: 0;
+    border: none;
+}
+
+.comment-content blockquote {
+    border-left: 4px solid rgba(0, 0, 0, 0.2);
+}
+
+.comment-content table th,
+.comment-content table td {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.comment-content hr {
+    border-top: 2px solid rgba(0, 0, 0, 0.2);
+}

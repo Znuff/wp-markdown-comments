@@ -1,0 +1,22 @@
+/* Markdown Toolbar - Only loaded when toolbar option is enabled */
+.markdown-toolbar {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 3px 3px 0 0;
+}
+
+.markdown-btn {
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.markdown-btn:active {
+    transform: translateY(1px);
+}
